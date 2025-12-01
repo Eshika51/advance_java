@@ -1,0 +1,18 @@
+package com.app.aop.config;
+
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
+
+import com.app.aop.utility.AccountDao;
+
+public class App {
+	public static void main(String[] args) {
+		AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext(AppConfig.class);
+		
+		AccountDao accountDao = context.getBean("accountDao", AccountDao.class);
+		
+		accountDao.addAccount();
+		accountDao.doWork();
+		
+		context.close();
+	}
+}

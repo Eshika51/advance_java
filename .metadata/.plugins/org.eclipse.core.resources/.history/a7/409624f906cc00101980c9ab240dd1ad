@@ -1,0 +1,5 @@
+package com.app.aop.config;
+
+public class AppConfig {
+
+}

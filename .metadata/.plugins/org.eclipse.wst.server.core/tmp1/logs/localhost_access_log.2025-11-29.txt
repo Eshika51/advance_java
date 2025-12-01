@@ -1,0 +1,15 @@
+127.0.0.1 - - [29/Nov/2025:08:11:55 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [29/Nov/2025:08:11:57 +0530] "GET /RestDemo2/ HTTP/1.1" 404 741
+0:0:0:0:0:0:0:1 - - [29/Nov/2025:08:11:57 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [29/Nov/2025:08:12:38 +0530] "GET /RestDemo2/api/students HTTP/1.1" 200 12
+0:0:0:0:0:0:0:1 - - [29/Nov/2025:08:12:49 +0530] "POST /RestDemo2/api/students HTTP/1.1" 200 76
+0:0:0:0:0:0:0:1 - - [29/Nov/2025:08:13:10 +0530] "POST /RestDemo2/api/students HTTP/1.1" 200 76
+0:0:0:0:0:0:0:1 - - [29/Nov/2025:08:13:30 +0530] "POST /RestDemo2/api/students HTTP/1.1" 200 78
+0:0:0:0:0:0:0:1 - - [29/Nov/2025:08:13:37 +0530] "GET /RestDemo2/api/students HTTP/1.1" 200 230
+0:0:0:0:0:0:0:1 - - [29/Nov/2025:08:13:55 +0530] "GET /RestDemo2/api/students/111 HTTP/1.1" 200 76
+0:0:0:0:0:0:0:1 - - [29/Nov/2025:08:14:01 +0530] "GET /RestDemo2/api/students/222 HTTP/1.1" 200 76
+0:0:0:0:0:0:0:1 - - [29/Nov/2025:08:14:19 +0530] "PUT /RestDemo2/api/students/333 HTTP/1.1" 202 -
+0:0:0:0:0:0:0:1 - - [29/Nov/2025:08:14:31 +0530] "GET /RestDemo2/api/students HTTP/1.1" 200 229
+0:0:0:0:0:0:0:1 - - [29/Nov/2025:08:14:46 +0530] "DELETE /RestDemo2/api/students/333 HTTP/1.1" 405 749
+0:0:0:0:0:0:0:1 - - [29/Nov/2025:08:15:09 +0530] "DELETE /RestDemo2/api/students/333 HTTP/1.1" 200 25
+0:0:0:0:0:0:0:1 - - [29/Nov/2025:08:15:18 +0530] "GET /RestDemo2/api/students HTTP/1.1" 200 12

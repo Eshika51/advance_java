@@ -1,0 +1,47 @@
+package com.app.dao;
+
+import org.hibernate.Session;
+import org.hibernate.SessionFactory;
+import org.hibernate.cfg.Configuration;
+
+import com.app.model.Book;
+import com.app.model.Student;
+
+public class DBConnection {
+	
+	public static SessionFactory sessionFactory = null;
+	public static Session session = null;
+	
+	public static SessionFactory getSessionFactory() {
+		SessionFactory sessionFactory = new Configuration().configure("hibernate.cfg.xml")
+										.addAnnotatedClass(Student.class)
+										.addAnnotatedClass(Book.class)
+										.buildSessionFactory();
+		
+		return sessionFactory;
+	}
+	
+	public static void startSession() {
+		sessionFactory = getSessionFactory();
+		session = sessionFactory.openSession();
+		session.beginTransaction();
+	}
+	
+	public static int saveBook(Book bk) {
+		
+	}
+	
+	public static int saveStudent(Student s) {
+		startSession();
+		int i = (int) session.save(s);
+		System.out.println("Student Registered!!");
+		session.getTransaction().commit();
+		destroy();
+		return i;
+	}
+	
+	public static void destroy() {
+		session.close();
+		sessionFactory.close();
+	}
+}

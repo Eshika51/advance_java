@@ -1,0 +1,86 @@
+<%@ page language="java" contentType="text/html; charset=ISO-8859-1"
+    pageEncoding="ISO-8859-1" import="com.app.model.ook, com.app.dao.DBConnection"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Book Form</title>
+<link href="resources/css/style.css" rel="stylesheet">
+</head>
+<body>
+<%
+	String operation = request.getParameter("operation");
+
+	int id = 0;
+	Book bk = new Book();
+	if(request.getParameter("id") != null){
+		id = Integer.parseInt(request.getParameter("id"));
+		bk = DBConnection.getBookById(id);
+	}
+%>
+<div class="container"><div>
+<%
+	if(operation.equals("add")){
+%>
+<h1>Add Book</h1>
+<%
+	}
+	if(operation.equals("edit")){
+%>
+<h1>Edit Book</h1>
+<%
+	}
+%>
+<form action="saveBook.jsp" method="post">
+<table>
+<%
+	if(id != 0){
+%>
+<tr>
+<td><input type="hidden" value="<%=bk.getbookId()%>"></td>
+</tr>
+<%
+	}
+%>
+<tr>
+<td>Enter book title:</td>
+<td><input type="text" name="title" required></td>
+</tr>
+
+<tr>
+<td>Enter book author:</td>
+<td><input type="text" name="author" required></td>
+</tr>
+
+<tr>
+<td>Enter book Publisher:</td>
+<td><input type="text" name="publisher" required></td>
+</tr>
+
+<tr>
+<td>Enter book Category:</td>
+<td><input type="text" name="category" required></td>
+</tr>
+
+<tr>
+<td>Enter book quantity:</td>
+<td><input type="number" name="quantity" required></td>
+</tr>
+
+<tr>
+<td>Enter book Status:</td>
+<td>
+<input type="radio" name="status" value="available">Available
+<input type="radio" name="status" value="not available">Not Available
+</td>
+</tr>
+
+<tr>
+<td><input type="reset" value="RESET"></td>
+<td><input type="submit" value="ADD"></td>
+</tr>
+</table>
+</form>
+</div></div>
+</body>
+</html>

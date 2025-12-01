@@ -1,0 +1,19 @@
+package com.app.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.RequestMapping;
+
+import com.app.entity.Student;
+
+@Controller
+@RequestMapping("/api")
+public class StudentController {
+	
+	@RequestMapping("/showForm")
+	public String studentForm(Model theModel) {
+		Student student = new Student();
+		theModel.addAttribute("theStudent", student);
+		return "studentForm";
+	}
+}

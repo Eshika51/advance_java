@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+    <bean id="date" class="com.app.Date">
+    <constructor-arg name="dd" type="int" value="22"/>
+    <constructor-arg name="mm" type="int" value="11"/>
+    <constructor-arg name="yy" type="int" value="2023"/>
+    </bean>
+    
+    <bean id="employee" class="com.app.Employee">
+    <constructor-arg name="empId" type="int" value="111"/>
+    <constructor-arg name="empName" value="Eshika Sharma"/>
+    <constructor-arg type="float" value="56789.05"/>
+    <constructor-arg ref="date"/>
+    </bean>
+</beans>
+ 

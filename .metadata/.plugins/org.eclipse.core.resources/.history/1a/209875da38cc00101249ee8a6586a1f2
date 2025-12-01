@@ -1,0 +1,41 @@
+package com.app;
+
+import java.io.File;
+import java.io.FileOutputStream;
+import java.io.IOException;
+import java.util.Scanner;
+
+import com.fasterxml.jackson.core.JsonParser;
+import com.fasterxml.jackson.core.exc.StreamReadException;
+import com.fasterxml.jackson.databind.DatabindException;
+import com.fasterxml.jackson.databind.MappingIterator;
+import com.fasterxml.jackson.databind.ObjectMapper;
+
+public class App {
+	public static void main(String[] args) throws StreamReadException, DatabindException, IOException {
+		Scanner sc = new Scanner(System.in);
+		
+		ObjectMapper obejMapper = new ObjectMapper();
+		
+		Student theStudent = obejMapper.readValue(new File("data/sample.json"), Student.class);
+		
+		System.out.println(theStudent);
+		
+		System.out.println("Enter Student Id:");
+		int id = sc.nextInt();
+		System.out.println("Enter Student First Name: ");
+		String firstName = sc.next();
+		System.out.println("Enter Student LastName: ");
+		String lastName = sc.next();
+		System.out.println("Enter Student is Active: ");
+		boolean active = sc.nextBoolean();
+		
+		Student student = new Student(id, firstName, lastName, active);
+		
+//		obejMapper.writeValue(new File("data/sample.json"), student);
+		obejMapper.writeValue(new FileOutputStream("data/sample.json", true), student);
+		
+		MappingIterator<Student> map = obejMapper.readerFor(Student.class).readValues("data/sample.json");
+		sc.close();
+	}
+}

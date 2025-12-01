@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete resource &apos;HibernateCRUD&apos;" deleteContents="false" description="Delete resource &apos;HibernateCRUD&apos;" element1="/HibernateCRUD" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1763629549407"/>
+</session>

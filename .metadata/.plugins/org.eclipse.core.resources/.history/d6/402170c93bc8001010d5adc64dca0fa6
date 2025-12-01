@@ -1,0 +1,22 @@
+package com.app;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class StreamAIPI {
+	public static void main(String[] args) {
+		List<Integer> list = new ArrayList<Integer>();
+		list.add(4);
+		list.add(3);
+		list.add(7);
+		list.add(9);
+		list.add(1);
+		int sum = 0;
+		
+		list.forEach(x -> {
+			if(x%2==0) {
+				sum+= 2*x;
+			}
+		});
+	}
+}

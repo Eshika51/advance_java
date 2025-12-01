@@ -1,0 +1,8 @@
+jdbc.driverClassName=com.mysql.cj.jdbc.Driver
+jbbc.url=mysql://localhost:3306/java
+jdbc.username=root
+jdbc.password=029906#Es
+hibernate.dialect=org.hibernate.dialect.MySQLdialect
+hibernate.show_sql=true
+hibernate.format_sql=true
+hibernate.hbm2ddl.auto=update

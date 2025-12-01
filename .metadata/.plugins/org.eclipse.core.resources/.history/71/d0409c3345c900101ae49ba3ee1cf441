@@ -1,0 +1,14 @@
+package com.app;
+
+public class Human {
+	private Heart heart;
+	
+	public Human() {
+		System.out.println("In default human");
+	}
+	
+	public Human(Heart heart) {
+		System.out.println("In para human");
+	}
+	
+}

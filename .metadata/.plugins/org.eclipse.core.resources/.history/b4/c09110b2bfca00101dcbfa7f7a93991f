@@ -1,0 +1,19 @@
+<%@ page language="java" contentType="text/html; charset=ISO-8859-1"
+    pageEncoding="ISO-8859-1"%>
+    <%@ taglib prefix="form" uri="http://www.springframework.org/tags" %>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Customer Form</title>
+</head>
+<body>
+<h1>Spring MVC - CRUD Operation</h1>
+<br><hr>
+<h2>Customer form</h2>
+<hr>
+<form:form action="saveCustomer" modelAttribute="theCustomer" method="post">
+
+</form:form>
+</body>
+</html>

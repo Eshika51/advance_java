@@ -1,0 +1,15 @@
+package com.app.aop.aspect;
+
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
+
+import com.app.aop.config.AppConfig;
+import com.app.aop.dao.AccountDao;
+
+public class App {
+	public static void main(String[] args) {
+		//read spring config class
+		AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext(AppConfig.class);
+		
+		AccountDao accountDao = context.getBean("accountDao", AccountDao.class);
+	}
+}

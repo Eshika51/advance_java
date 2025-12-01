@@ -1,0 +1,17 @@
+package com.app.entity;
+
+import java.util.Map;
+
+import lombok.Getter;
+import lombok.Setter;
+
+@Getter
+@Setter
+public class Student {
+	private String firstName;
+	private String lastName;
+	private String country;
+	private Map<String, String> countryOptions;
+	private String favoriteLanguage;
+	private String[] operatingSystems;
+}

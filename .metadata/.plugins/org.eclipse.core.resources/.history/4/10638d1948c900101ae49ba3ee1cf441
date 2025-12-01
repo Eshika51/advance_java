@@ -1,0 +1,14 @@
+package com.app;
+
+public class Heart {
+	private String nameOfAnimal;
+	private String noOfHearts;
+	
+	public Heart() {
+		System.out.println("In default heart");
+	}
+	
+	public void pumping() {
+		System.out.println("You are alive");
+	}
+}

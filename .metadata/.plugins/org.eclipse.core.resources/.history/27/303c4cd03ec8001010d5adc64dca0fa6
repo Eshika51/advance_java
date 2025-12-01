@@ -1,0 +1,10 @@
+package com.app;
+
+import java.util.List;
+
+public class StreamAIPI {
+	public static void main(String[] args) {
+		List<Integer> list = 
+		list.stream().map()
+	}
+}

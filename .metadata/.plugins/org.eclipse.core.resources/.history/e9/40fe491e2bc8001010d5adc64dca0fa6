@@ -1,0 +1,30 @@
+package com.app;
+
+import java.util.List;
+import java.util.function.Predicate;
+
+public class PredicateDemo {
+	public static void main(String[] args) {
+		List<Instructor> list = Instructors.getAll();
+		
+		System.out.println("-----------");
+		Predicate<Instructor> pp = (x) ->  (x.getYearsOfExperience()>5);   //write the return word is not compulsory
+		list.forEach(i -> {
+			if(pp.test(i))
+				System.out.println(i.getName());
+ 		});
+
+		System.out.println("-----------");
+		Predicate<Integer> p = i -> i>10;
+		System.out.println(p.test(100));
+		
+		Predicate<Integer> p1 = i -> (i%2 == 0);
+		System.out.println(p1.test(44));
+		
+		System.out.println(p.and(p1).test(8));
+		
+		System.out.println(p.or(p1).test(8));
+		
+		System.out.println(p.and(p1.negate()).test(55));
+	}
+}

@@ -1,0 +1,5 @@
+package com.app.aop.utility;
+
+public class MembershipDao {
+
+}

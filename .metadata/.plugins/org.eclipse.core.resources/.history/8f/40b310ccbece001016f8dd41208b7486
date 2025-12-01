@@ -1,0 +1,18 @@
+package com.app.aop.utility;
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class MembershipDao {
+	public void addMembership() {
+		System.out.println("Adding my membership account");
+	}
+	
+	public void addAccount() {
+		System.out.println("In membership account...");
+	}
+	
+	public void renewMember() {
+		System.out.println("Renew Members...");
+	}
+}

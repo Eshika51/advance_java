@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Main DashBoard</title>
+</head>
+<body>
+<h1>Library Management System</h1>
+<br><hr><br>
+<a href="login.jsp?role=teacher">Teacher</a>
+<a href="login.jsp?role=student">Student</a>
+</body>
+</html>

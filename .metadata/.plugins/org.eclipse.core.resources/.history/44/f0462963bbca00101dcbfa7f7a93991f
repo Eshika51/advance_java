@@ -1,0 +1,36 @@
+package com.app.dao;
+
+import java.util.List;
+
+import org.springframework.stereotype.Repository;
+
+import com.app.entity.Customer;
+
+@Repository
+public class CustomerDaoImpl implements CustomerDao {
+
+	@Override
+	public List<Customer> getCustomers() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public void saveCustomer(Customer customer) {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public Customer getCustomer(int theId) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public void deleteCustomer(int theid) {
+		// TODO Auto-generated method stub
+		
+	}
+
+}

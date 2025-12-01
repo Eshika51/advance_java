@@ -1,0 +1,34 @@
+package com.app;
+
+import org.springframework.beans.factory.annotation.Value;
+
+public class Student {
+	@Value("Sayalee")
+	private String name;
+	
+	@Value("Spring")
+	private String interestedCourse;
+	private String hobby;
+	public String getName() {
+		return name;
+	}
+	public void setName(String name) {
+		this.name = name;
+	}
+	public String getInterestedCourse() {
+		return interestedCourse;
+	}
+	public void setInterestedCourse(String interestedCourse) {
+		this.interestedCourse = interestedCourse;
+	}
+	public String getHobby() {
+		return hobby;
+	}
+	
+	@Value("Cooking")
+	public void setHobby(String hobby) {
+		this.hobby = hobby;
+	}
+	
+	
+}

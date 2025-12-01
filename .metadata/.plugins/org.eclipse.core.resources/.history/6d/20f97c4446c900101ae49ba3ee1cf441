@@ -1,0 +1,32 @@
+package com.app;
+
+public class Human {
+	private Heart heart;
+	
+	public Human() {
+		System.out.println("In default human");
+	}
+	
+	@Autowire
+	public Human(Heart heart) {
+		System.out.println("In para human");
+		this.heart = heart;
+	}
+
+	public Heart getHeart() {
+		return heart;
+	}
+
+	public void setHeart(Heart heart) {
+		System.out.println("In setter hUman");
+		this.heart = heart;
+	}
+	
+	public void pump() {
+		if(heart!=null)
+			heart.pumping();
+		else
+			System.out.println("You are dead");
+	}
+	
+}

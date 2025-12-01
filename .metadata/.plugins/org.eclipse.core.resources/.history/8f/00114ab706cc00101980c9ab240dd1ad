@@ -1,0 +1,5 @@
+package com.app.aop.aspect;
+
+public class MyDemoLoggingAspect {
+
+}

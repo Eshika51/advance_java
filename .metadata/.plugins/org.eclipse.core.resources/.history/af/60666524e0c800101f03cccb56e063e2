@@ -1,0 +1,31 @@
+<%@page import="com.app.dao.DBConnection, com.app.model.Book"%>
+<%@ page language="java" contentType="text/html; charset=ISO-8859-1"
+    pageEncoding="ISO-8859-1"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Borrow and Return Book</title>
+</head>
+<body>
+<%
+	int id = Integer.parseInt(request.getParameter("id"));
+	Book bk = DBConnection.getBookById(id);
+	
+	String role = (String)session.getAttribute("role");
+	
+	if(bk.getStatus().equals("availabel")){
+		int num = DBConnection.borrowBook(bk);
+		
+		if(num!=0){
+			out.print("Book Borrowed!!");
+			request.getRequestDispatcher("bookView.jsp?role="+role).include(request, response);
+		}
+		else{
+			out.print("Error!!!");
+			request.getRequestDispatcher("bookView.jsp?role="+role).include(request, response);
+		}
+	}
+%>
+</body>
+</html>

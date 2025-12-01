@@ -1,0 +1,14 @@
+package com.app.aop.utility;
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class AccountDao {
+	public void addAccount() {
+		System.out.println("Adding my Account");
+	}
+	
+	public void doWork() {
+		System.out.println("Auditing...");
+	}
+}

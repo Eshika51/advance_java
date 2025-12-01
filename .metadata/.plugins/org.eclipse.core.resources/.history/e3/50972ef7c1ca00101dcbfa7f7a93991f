@@ -1,0 +1,44 @@
+package com.app.controller;
+
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.ModelAttribute;
+import org.springframework.web.bind.annotation.RequestMapping;
+
+import com.app.entity.Customer;
+import com.app.service.CustomerService;
+
+@Controller
+@RequestMapping("customer")
+public class CustomerController {
+	
+	@Autowired
+	private CustomerService customerService;
+	
+	@RequestMapping("/list")
+	public String listCustomer(Model theModel) {
+		List<Customer> theCustomers = customerService.getCustomers();
+		
+		theModel.addAttribute("listCust", theCustomers);
+		
+		return "listCustomers";
+	}
+	
+	@RequestMapping("/showForm")
+	public String showFormForAdd(Model theModel) {
+		Customer customer = new Customer();
+		
+		theModel.addAttribute("theCustomer", customer);
+		return "customerForm";
+	}
+	
+	@RequestMapping("/saveCustomer")
+	public String saveCustomer(@ModelAttribute("theCustomer") Customer customer) {
+		customerService.saveCustomer(customer);
+		
+		return "redirect:/customer/list";
+	}
+}

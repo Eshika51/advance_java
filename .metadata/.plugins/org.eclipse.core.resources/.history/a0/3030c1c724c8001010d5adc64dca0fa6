@@ -1,0 +1,12 @@
+package com.app;
+
+import java.util.List;
+import java.util.function.BiConsumer;
+
+public class BiconsumerDemo {
+	public static void main(String[] args) {
+		List<Instructor> list = Instructors.getAll();
+
+		BiConsumer<String, Integer> biConsumer = (x, y) -> {
+	}
+}

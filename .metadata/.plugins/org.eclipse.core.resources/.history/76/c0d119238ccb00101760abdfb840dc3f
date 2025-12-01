@@ -1,0 +1,20 @@
+package com.app.aop.aspect;
+
+import org.aspectj.lang.annotation.Aspect;
+import org.aspectj.lang.annotation.Before;
+import org.springframework.stereotype.Component;
+
+@Aspect
+@Component
+public class AOPExample {
+	
+	@Before("execution(public void com.app.aop.utility.AccountDao.addAccount())")
+	public void adddBeforeAdvice() {
+		System.out.println("@Before advice called");
+	}
+	
+	@Before("execution(*void add*(..)")
+	public void addBeforeAdvice2() {
+		System.out.println("@Before Advice2 called");
+	}
+}
